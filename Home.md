@@ -13,7 +13,7 @@ Team Members:
 
 [Ayesha Aamer](https://github.com/aaaamer1)
 
-[Aditi Padhii](https://github.com/aditipadhii)
+[Aditi Padhi](https://github.com/aditipadhii)
 
 
 ***
