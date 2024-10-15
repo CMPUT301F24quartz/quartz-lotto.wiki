@@ -2,17 +2,17 @@
 
 | User StoryID  | Description   | Story Points | Risk | Release |
 | ------------- | ------------- | ------------ | ---- | ------- |
-| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event  | 3 | Medium | Half-Way |
-| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event  | 2 | Low | Half-Way |
-| US 01.02.01 | As an entrant, I want to provide my personal information such as name, email, and optional phone number in the app | 2 | Low | Half-Way |
-| US 01.02.02 | As an entrant, I want to update information such as name, email, and contact information on my profile | 2 | Low | Half-way |
+| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event  | 3 | Medium | Half-Way Checkpoint |
+| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event  | 2 | Low | Half-Way Checkpoint |
+| US 01.02.01 | As an entrant, I want to provide my personal information such as name, email, and optional phone number in the app | 2 | Low | Half-Way Checkpoint |
+| US 01.02.02 | As an entrant, I want to update information such as name, email, and contact information on my profile | 2 | Low | Half-way Checkpoint |
 | US 01.03.01 | As an entrant, I want to upload a profile picture for a more personalized experience | 3 | Low | After Half-way |
 | US 01.03.02 | As an entrant, I want to remove my profile picture if needed | 2 | Low | After Half-way |
 | US 01.03.03 | As an entrant, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet | 5 | Medium | After Half-way |
 | US 01.04.01 | As an entrant, I want to receive notifications when chosen from the waiting list | 3 | Medium | After Half-way |
 | US 01.04.02 | As an entrant, I want to receive notifications if not chosen | 3 | Medium | After Half-way |
 | US 01.04.03 | As an entrant, I want to opt out of receiving notifications from organizers and admins | 2 | Low | After Half-way |
-| US 01.05.01 | As an entrant, I want another chance to be chosen from the waiting list if a selected user declines an invitation | 4 | Medium | Half-way |
+| US 01.05.01 | As an entrant, I want another chance to be chosen from the waiting list if a selected user declines an invitation | 4 | Medium | Half-way Checkpoint |
 | US 01.05.02 | As an entrant, I want to accept the invitation to register when chosen | 3 | Medium | After Half-way | 
 | US 01.05.03 | As an entrant, I want to decline the invitation when chosen | 2 | Low | After Half-way |
 | US 01.06.01 | As an entrant, I want to view event details by scanning the promotional QR code | 5 | High | After Half-Way |
