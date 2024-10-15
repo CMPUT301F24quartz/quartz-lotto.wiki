@@ -1,5 +1,6 @@
+**Entrant Stories:**
 
-| User StoryID  | Description   | 
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| User StoryID  | Description   | Story Points | Risk | 
+| ------------- | ------------- | ------------ | ---- |
+| Content Cell  | Content Cell  | 
 | Content Cell  | Content Cell  |
