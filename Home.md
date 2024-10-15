@@ -4,8 +4,16 @@ Welcome to the quartz-lotto wiki!
 
 
 Team Members:
-[llLucidll](https://github.com/llLucidll)
-![](https://github.com/llLucidll)
+[Akhil Sunil](https://github.com/llLucidll)
+
+[Ayra Qutub](https://github.com/ayraqutub)
+
+[Francis Garcia](https://github.com/fgarcia06)
+
+[Ayesha Aamer](https://github.com/aaaamer1)
+
+[Aditi Padhii](https://github.com/aditipadhii)
+
 
 ***
 Project Part 2:
