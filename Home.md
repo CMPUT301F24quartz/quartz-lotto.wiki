@@ -4,6 +4,8 @@ Welcome to the quartz-lotto wiki!
 
 
 Team Members:
+[llLucidll](https://github.com/llLucidll)
+![](https://github.com/account)
 
 ***
 Project Part 2:
