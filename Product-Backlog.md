@@ -1,3 +1,5 @@
+**Total Story Points: 108**
+
 **Entrant Stories:**
 
 | User StoryID  | Description   | Story Points | Risk | Release |
