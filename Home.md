@@ -21,6 +21,6 @@ Project Part 2:
 
 [CRC Cards](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/CRC%20Cards.pdf)
 
-[Product Backlog](https://github.com/CMPUT301F24quartz/quartz-lotto/wiki/Product-Backlog)
+[Product Backlog](https://github.com/orgs/CMPUT301F24quartz/projects/1)
 
 [UI Mockup and Storyboard](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Storyboard%20and%20UI%20Mockup.pdf)
