@@ -15,11 +15,11 @@ Team Members:
 
 [Akhil Sunil](https://github.com/llLucidll)
 
-[Ayra Qutub](https://github.com/ayraqutub)
+[Ayra Qutub](https://github.com/ayraqutub) Gitter
 
 [Francis Garcia](https://github.com/fgarcia06)
 
-[Ayesha Aamer](https://github.com/aaaamer1)
+[Ayesha Aamer](https://github.com/aaaamer1) HR
 
 [Aditi Padhi](https://github.com/aditipadhii)
 
