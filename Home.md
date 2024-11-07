@@ -35,5 +35,7 @@ Project Part 2:
 ***
 Project Part 3:
 [Sprint meeting 1](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%201.pdf)
+
 [Sprint Meeting 2](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%202.pdf)
+
 [Sprint meeting 3](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%203.pdf)
