@@ -34,6 +34,7 @@ Project Part 2:
 [UI Mockup and Storyboard](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Storyboard%20and%20UI%20Mockup.pdf)
 ***
 Project Part 3:
+
 [Sprint meeting 1](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%201.pdf)
 
 [Sprint Meeting 2](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%202.pdf)
