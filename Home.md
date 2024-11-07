@@ -15,7 +15,7 @@ Team Members:
 
 [Akhil Sunil](https://github.com/llLucidll)
 
-[Ayra Qutub](https://github.com/ayraqutub)
+[Ayra Qutub](https://github.com/ayraqutub) Gitten
 
 [Francis Garcia](https://github.com/fgarcia06)
 
@@ -32,3 +32,8 @@ Project Part 2:
 [Product Backlog](https://github.com/orgs/CMPUT301F24quartz/projects/1)
 
 [UI Mockup and Storyboard](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Storyboard%20and%20UI%20Mockup.pdf)
+***
+Project Part 3:
+[Sprint meeting 1](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%201.pdf)
+[Sprint Meeting 2](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%202.pdf)
+[Sprint meeting 3](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%203.pdf)
