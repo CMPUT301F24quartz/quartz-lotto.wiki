@@ -15,7 +15,7 @@ Team Members:
 
 [Akhil Sunil](https://github.com/llLucidll)
 
-[Ayra Qutub](https://github.com/ayraqutub) Gitty
+[Ayra Qutub](https://github.com/ayraqutub) Gitten
 
 [Francis Garcia](https://github.com/fgarcia06)
 
