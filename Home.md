@@ -31,7 +31,7 @@ Project Part 2:
 
 [Product Backlog](https://github.com/orgs/CMPUT301F24quartz/projects/1)
 
-[UI Mockup and Storyboard (updated)](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/UI%20Storyboard%20-%20quartz.pdf)
+[UI Mockup and Storyboard](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/UI%20Storyboard%20-%20quartz.pdf)
 ***
 Project Part 3:
 
