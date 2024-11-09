@@ -35,6 +35,9 @@ Project Part 2:
 ***
 Project Part 3:
 
+[UML](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/UML.pdf)
+[Updated UI](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/UI%20Storyboard%20-%20quartz.pdf)
+
 [Sprint meeting 1](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%201.pdf)
 
 [Sprint Meeting 2](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%202.pdf)
