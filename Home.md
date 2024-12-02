@@ -49,7 +49,7 @@ Project Part 3:
 
 Project Part 4:
 
-[UML]()
+[updated UML](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/UML.pdf)
 
 [Updated UI]()
 
