@@ -53,4 +53,4 @@ Project Part 4:
 
 [Updated UI]()
 
-[Updated CRC Cards]()
+[Updated CRC Cards](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/CRC_P4.pdf)
