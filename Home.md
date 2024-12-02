@@ -51,7 +51,7 @@ Project Part 4:
 
 [updated UML](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/UML.pdf)
 
-[Updated UI]()
+[Updated UI](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/pt4storyoard.pdf)
 
 [Updated CRC Cards](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/CRC_P4.pdf)
 
