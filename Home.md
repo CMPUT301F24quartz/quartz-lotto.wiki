@@ -40,11 +40,11 @@ Project Part 3:
 
 [Updated CRC Cards](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/CRC%20Cards-2.pdf)
 
-[Sprint meeting 1](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%201.pdf)
+[Sprint Meeting 1](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%201.pdf)
 
 [Sprint Meeting 2](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%202.pdf)
 
-[Sprint meeting 3](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%203.pdf)
+[Sprint Meeting 3](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%203.pdf)
 ***
 
 Project Part 4:
@@ -54,3 +54,7 @@ Project Part 4:
 [Updated UI]()
 
 [Updated CRC Cards](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/CRC_P4.pdf)
+
+[Sprint Meeting 4](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%204.pdf)
+
+[Sprint Meeting 5](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%205.pdf)
