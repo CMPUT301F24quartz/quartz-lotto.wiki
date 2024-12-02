@@ -45,3 +45,12 @@ Project Part 3:
 [Sprint Meeting 2](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%202.pdf)
 
 [Sprint meeting 3](https://github.com/CMPUT301F24quartz/quartz-lotto/blob/main/doc/Sprint%203.pdf)
+***
+
+Project Part 4:
+
+[UML]()
+
+[Updated UI]()
+
+[Updated CRC Cards]()
